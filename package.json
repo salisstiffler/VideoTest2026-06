@@ -1,0 +1,20 @@
+{
+  "name": "video-auto-workflow",
+  "version": "1.0.0",
+  "description": "Auto video processing and uploading",
+  "main": "main.js",
+  "scripts": {
+    "start": "node main.js",
+    "test": "mocha tests/**/*.test.js"
+  },
+  "dependencies": {
+    "fluent-ffmpeg": "^2.1.3",
+    "playwright": "^1.49.0",
+    "fs-extra": "^11.2.0",
+    "axios": "^1.7.9"
+  },
+  "devDependencies": {
+    "mocha": "^10.2.0",
+    "chai": "^4.3.7"
+  }
+}

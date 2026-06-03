@@ -1,0 +1,9 @@
+{
+  "logoPath": "assets/logo.png",
+  "fontPath": "assets/fonts/SourceHanSans-Bold.otf",
+  "outputDir": "output",
+  "tempDir": "temp",
+  "profilesDir": "profiles",
+  "douyinProfile": "profiles/douyin",
+  "bilibiliProfile": "profiles/bilibili"
+}
