@@ -1,6 +1,6 @@
 {
   "logoPath": "assets/logo.png",
-  "fontPath": "assets/fonts/SourceHanSans-Bold.otf",
+  "fontPath": "C:/Windows/Fonts/msyh.ttc",
   "outputDir": "output",
   "tempDir": "temp",
   "profilesDir": "profiles",
