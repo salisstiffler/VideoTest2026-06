@@ -48,4 +48,15 @@ node main.js "C:/Users/Videos/video.mp4"
 修改 `config.json` 可以调整：
 - `logoPath`: Logo 图片路径。
 - `fontPath`: 字体路径 (默认使用系统微软雅黑)。
-- `outputDir`: 最终视频和封面的输出位置。
+## 7. 接下来你需要做的事情
+
+1.  **准备账号登录 (必须)**:
+    运行以下命令完成首次扫码登录，否则自动化上传会失败：
+    - `node login.js douyin`
+    - `node login.js bilibili`
+2.  **替换 Logo**:
+    将你自己的 Logo 图片重命名为 `logo.png` 并替换 `assets/logo.png`。
+3.  **准备 YouTube Cookies (可选)**:
+    如果你需要下载受限的 YouTube 视频，请将导出的 `cookies.txt` 放在项目根目录。
+4.  **开始处理**:
+    使用 `node main.js <地址>` 开始你的自动化流程。
